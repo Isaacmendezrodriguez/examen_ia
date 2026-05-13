@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+joblib
+fastapi
+uvicorn
+pydantic
+python-dotenv
+sqlalchemy
+pyodbc
+kafka-python
+jupyter
